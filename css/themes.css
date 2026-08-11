@@ -982,3 +982,65 @@ body.light-mode.theme-maximalism .card {
   border: 3px solid #1A1A1A;
   color: #1A1A1A;
 }
+
+/* -----------------------------------------------------------------------
+   THEME 19: MODERN DARK (System-friendly, neutral dark mode)
+   ----------------------------------------------------------------------- */
+body.theme-modern-dark {
+  --bg-primary: #0B1116; /* page background */
+  --bg-secondary: #0F1720; /* side panels / nav */
+  --bg-card: rgba(255,255,255,0.03); /* card surface */
+  --bg-card-hover: rgba(255,255,255,0.05);
+  --text-primary: #E6EEF8; /* main text */
+  --text-secondary: #A6B0BD; /* subtitles */
+  --text-muted: #8593A6; /* muted */
+  --accent-cyan: #22D3EE; /* bright accent */
+  --accent-purple: #7C3AED; /* secondary accent */
+  --accent-glow: rgba(124,58,237,0.14);
+  --border-color: rgba(255,255,255,0.06);
+  --border-glow: rgba(34,211,238,0.10);
+  --shadow-lg: 0 12px 30px rgba(2,6,23,0.6);
+  --radius-md: 12px;
+  --backdrop-blur: blur(10px) saturate(140%);
+  --font-main: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(180deg, #071018 0%, #0B1116 100%);
+}
+
+body.theme-modern-dark .card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: 0 8px 26px rgba(3,8,18,0.6);
+  color: var(--text-primary);
+}
+
+body.theme-modern-dark .card:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--accent-glow);
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(2,6,23,0.75);
+}
+
+body.theme-modern-dark .btn-primary {
+  background: linear-gradient(135deg, var(--accent-cyan) 0%, var(--accent-purple) 100%);
+  color: #ffffff;
+  box-shadow: 0 6px 24px var(--accent-glow);
+  border: 1px solid rgba(255,255,255,0.04);
+}
+
+body.theme-modern-dark .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(34,211,238,0.14), 0 6px 24px rgba(124,58,237,0.08);
+}
+
+body.theme-modern-dark .btn-secondary {
+  background: rgba(255,255,255,0.02);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+body.theme-modern-dark a { color: var(--accent-cyan); }
+
+/* Utility: allow toggling via .dark-mode on root too */
+.dark-mode { }
+
