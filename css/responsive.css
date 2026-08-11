@@ -1,0 +1,59 @@
+/* ==========================================================================
+   NeoVerse UI Lab - Responsive Viewport Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hero-title {
+    font-size: 3.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 1rem;
+  }
+  .nav-links {
+    display: none; /* Mobile menu can collapse or rely on side drawer */
+  }
+  .grid-2, .grid-3, .grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .hero-title {
+    font-size: 2.4rem;
+  }
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+  }
+  .btn {
+    width: 100%;
+  }
+  .side-drawer {
+    width: 290px;
+  }
+  .git-flow-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .flow-arrow-icon {
+    transform: rotate(90deg);
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 3.5rem 0;
+  }
+  .section-title {
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,984 @@
+/* ==========================================================================
+   NeoVerse UI Lab - 18 Complete Design System Themes (Dark & Light Modes)
+   Refined strictly to match authentic UI Design Language Specs
+   ========================================================================== */
+
+/* -----------------------------------------------------------------------
+   THEME 1: GLASSMORPHISM
+   ----------------------------------------------------------------------- */
+body.theme-glassmorphism {
+  --bg-primary: #0F0B1E;
+  --bg-secondary: #1A1035;
+  --bg-card: rgba(255, 255, 255, 0.06);
+  --bg-card-hover: rgba(255, 255, 255, 0.12);
+  --text-primary: #F3F4F6;
+  --text-secondary: #9CA3AF;
+  --text-muted: #6B7280;
+  --accent-cyan: #A78BFA;
+  --accent-purple: #7C6EF2;
+  --accent-pink: #F472B6;
+  --border-color: rgba(255, 255, 255, 0.12);
+  --border-glow: rgba(167, 139, 250, 0.4);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.35);
+  --radius-md: 20px;
+  --backdrop-blur: blur(20px) saturate(180%);
+  --font-main: 'Outfit', sans-serif;
+  --font-heading: 'Space Grotesk', sans-serif;
+  background: radial-gradient(circle at 20% 20%, #1F143D 0%, #0F0B1E 50%),
+              radial-gradient(circle at 80% 80%, #1A1035 0%, #0F0B1E 60%);
+}
+body.theme-glassmorphism::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 50% 40% at 25% 30%, rgba(124, 110, 242, 0.22) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 75% 70%, rgba(167, 139, 250, 0.22) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+body.theme-glassmorphism .card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+  border-radius: 20px;
+}
+body.theme-glassmorphism .btn-primary {
+  background: rgba(167, 139, 250, 0.2);
+  border: 1px solid rgba(167, 139, 250, 0.5);
+  color: #F3F4F6;
+  box-shadow: 0 0 20px rgba(167, 139, 250, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(12px);
+}
+
+/* -----------------------------------------------------------------------
+   THEME 2: NEUMORPHISM (Soft Extruded UI)
+   ----------------------------------------------------------------------- */
+body.theme-neumorphism {
+  --bg-primary: #2B2F38;
+  --bg-secondary: #24272f;
+  --bg-card: #2B2F38;
+  --bg-card-hover: #2E323C;
+  --text-primary: #E4E7EC;
+  --text-secondary: #8B93A3;
+  --text-muted: #6B7280;
+  --accent-cyan: #6C8FFF;
+  --accent-purple: #8B93A3;
+  --accent-pink: #FF6C8F;
+  --border-color: transparent;
+  --border-glow: rgba(108, 143, 255, 0.25);
+  --shadow-lg: 6px 6px 12px #1E2127, -6px -6px 12px #383D48;
+  --radius-md: 20px;
+  --backdrop-blur: none;
+  --font-main: 'Outfit', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+  background: #2B2F38;
+}
+body.theme-neumorphism .card {
+  background: #2B2F38;
+  box-shadow: 6px 6px 12px #1E2127, -6px -6px 12px #383D48;
+  border: none;
+  backdrop-filter: none;
+  border-radius: 20px;
+}
+body.theme-neumorphism .card:hover {
+  box-shadow: 9px 9px 18px #1E2127, -9px -9px 18px #383D48;
+}
+body.theme-neumorphism .navbar {
+  background: #2B2F38;
+  box-shadow: 0 4px 10px #1E2127;
+  border-bottom: none;
+}
+body.theme-neumorphism .btn-primary {
+  background: #2B2F38;
+  color: #6C8FFF;
+  box-shadow: 5px 5px 10px #1E2127, -5px -5px 10px #383D48;
+  border: none;
+  border-radius: 16px;
+}
+body.theme-neumorphism .btn-primary:active,
+body.theme-neumorphism .btn-primary.active {
+  box-shadow: inset 4px 4px 8px #1E2127, inset -4px -4px 8px #383D48;
+}
+
+/* -----------------------------------------------------------------------
+   THEME 3: CLAYMORPHISM (3D Soft Inflated Clay)
+   ----------------------------------------------------------------------- */
+body.theme-claymorphism {
+  --bg-primary: #1e1b4b;
+  --bg-secondary: #2e2a72;
+  --bg-card: #2d286d;
+  --bg-card-hover: #35307c;
+  --text-primary: #f5f3ff;
+  --text-secondary: #c7d2fe;
+  --text-muted: #818cf8;
+  --accent-cyan: #818cf8;
+  --accent-purple: #c084fc;
+  --accent-pink: #f472b6;
+  --border-color: transparent;
+  --border-glow: rgba(192, 132, 252, 0.4);
+  --shadow-lg: 14px 18px 36px rgba(0, 0, 0, 0.45), inset 7px 7px 14px rgba(255, 255, 255, 0.12), inset -7px -7px 14px rgba(0, 0, 0, 0.45);
+  --radius-md: 30px;
+  --backdrop-blur: none;
+  --font-main: 'Outfit', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+  background: #1e1b4b;
+}
+body.theme-claymorphism .card {
+  background: #2d286d;
+  color: #f5f3ff;
+  box-shadow: 14px 18px 36px rgba(0, 0, 0, 0.45), inset 7px 7px 14px rgba(255, 255, 255, 0.12), inset -7px -7px 14px rgba(0, 0, 0, 0.45);
+  border: none;
+  border-radius: 30px;
+}
+body.theme-claymorphism .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 18px 24px 45px rgba(0, 0, 0, 0.55), inset 9px 9px 18px rgba(255, 255, 255, 0.18), inset -9px -9px 18px rgba(0, 0, 0, 0.5);
+}
+body.theme-claymorphism .btn-primary {
+  background: linear-gradient(135deg, #5b6ef5, #a855f7);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 8px 10px 20px rgba(91, 110, 245, 0.4), inset 4px 4px 8px rgba(255, 255, 255, 0.4), inset -4px -4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 24px;
+  border: none;
+}
+
+/* -----------------------------------------------------------------------
+   THEME 4: LIQUID GLASS (Refractive Apple-Style Glass)
+   ----------------------------------------------------------------------- */
+body.theme-liquid-glass {
+  --bg-primary: #0A0D18;
+  --bg-secondary: #121829;
+  --bg-card: rgba(30, 30, 30, 0.5);
+  --bg-card-hover: rgba(45, 45, 45, 0.65);
+  --text-primary: #F5F5F7;
+  --text-secondary: #A1A1A6;
+  --text-muted: #6E6E73;
+  --accent-cyan: #0A84FF;
+  --accent-purple: #5E5CE6;
+  --accent-pink: #FF375F;
+  --border-color: rgba(255, 255, 255, 0.15);
+  --border-glow: rgba(10, 132, 255, 0.4);
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.6);
+  --radius-md: 26px;
+  --backdrop-blur: blur(30px) saturate(180%);
+  --font-main: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Outfit', sans-serif;
+  background: radial-gradient(circle at 30% 30%, #151D33 0%, #0A0D18 70%);
+}
+body.theme-liquid-glass::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 25%, rgba(10, 132, 255, 0.2) 0%, transparent 50%),
+    radial-gradient(circle at 80% 75%, rgba(94, 92, 230, 0.2) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+body.theme-liquid-glass .card {
+  background: rgba(30, 30, 30, 0.5);
+  backdrop-filter: blur(30px) saturate(180%);
+  -webkit-backdrop-filter: blur(30px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  border-radius: 26px;
+}
+
+/* -----------------------------------------------------------------------
+   THEME 5: CYBERPUNK (HUD / Glitch Dystopia)
+   ----------------------------------------------------------------------- */
+body.theme-cyberpunk {
+  --bg-primary: #0A0A0F;
+  --bg-secondary: #14141F;
+  --bg-card: #14141F;
+  --bg-card-hover: #1C1C2B;
+  --text-primary: #E8E8F0;
+  --text-secondary: #00F0FF;
+  --text-muted: #7A7A8C;
+  --accent-cyan: #00F0FF;
+  --accent-purple: #FF2E88;
+  --border-color: rgba(0, 240, 255, 0.4);
+  --border-glow: rgba(0, 240, 255, 0.8);
+  --shadow-lg: 4px 4px 0 #FF2E88;
+  --radius-md: 0px;
+  --backdrop-blur: none;
+  --font-main: 'Fira Code', monospace;
+  background: #0A0A0F;
+}
+body.theme-cyberpunk::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.15) 1px, transparent 1px, transparent 2px);
+  pointer-events: none;
+  z-index: 1;
+}
+body.theme-cyberpunk .card {
+  background: #14141F;
+  border: 1px solid rgba(0, 240, 255, 0.4);
+  box-shadow: 4px 4px 0 #FF2E88;
+  border-radius: 0px;
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+}
+body.theme-cyberpunk .card:hover {
+  border-color: #00F0FF;
+  box-shadow: 6px 6px 0 #FF2E88;
+}
+
+/* -----------------------------------------------------------------------
+   THEME 6: MATERIAL DESIGN 3 (Dynamic Dynamic Color)
+   ----------------------------------------------------------------------- */
+body.theme-material3 {
+  --bg-primary: #1C1B1F;
+  --bg-secondary: #2B2930;
+  --bg-card: #2B2930;
+  --bg-card-hover: #36343B;
+  --text-primary: #E6E1E5;
+  --text-secondary: #CAC4D0;
+  --text-muted: #938F99;
+  --accent-cyan: #D0BCFF;
+  --accent-purple: #4F378B;
+  --border-color: #79747E;
+  --border-glow: rgba(208, 188, 255, 0.3);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.3);
+  --radius-md: 24px;
+  --backdrop-blur: none;
+  --font-main: 'Roboto', sans-serif;
+  background: #1C1B1F;
+}
+body.theme-material3 .card {
+  background: #2B2930;
+  border-radius: 24px;
+  border: none;
+}
+body.theme-material3 .btn-primary {
+  background: #D0BCFF;
+  color: #381E72;
+  border-radius: 100px;
+}
+
+/* -----------------------------------------------------------------------
+   THEME 7: NEO-BRUTALISM (Raw Thick Hard Shadow)
+   ----------------------------------------------------------------------- */
+body.theme-brutalism {
+  --bg-primary: #0D0D0D;
+  --bg-secondary: #1A1A1A;
+  --bg-card: #FFE500;
+  --bg-card-hover: #FFF066;
+  --text-primary: #FFFFFF;
+  --text-secondary: #E0E0E0;
+  --text-muted: #A0A0A0;
+  --accent-cyan: #3EFFA5;
+  --accent-purple: #FF3EA5;
+  --border-color: #FFFFFF;
+  --shadow-lg: 6px 6px 0 #FFFFFF;
+  --radius-md: 0px;
+  --backdrop-blur: none;
+  --font-main: 'Space Grotesk', sans-serif;
+  background: #0D0D0D;
+}
+body.theme-brutalism .card {
+  background: #FFE500;
+  color: #000000;
+  border: 3px solid #FFFFFF;
+  box-shadow: 6px 6px 0 #FFFFFF;
+  border-radius: 0px;
+}
+body.theme-brutalism .card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0 #FFFFFF;
+}
+
+/* -----------------------------------------------------------------------
+   THEME 8: BENTO UI (Modular Precision Grid)
+   ----------------------------------------------------------------------- */
+body.theme-bento {
+  --bg-primary: #09090B;
+  --bg-secondary: #141417;
+  --bg-card: #18181B;
+  --bg-card-hover: #202024;
+  --text-primary: #FAFAFA;
+  --text-secondary: #A1A1AA;
+  --text-muted: #71717A;
+  --accent-cyan: #818CF8;
+  --accent-purple: #6366F1;
+  --border-color: #27272A;
+  --shadow-lg: 0 1px 3px rgba(0, 0, 0, 0.5);
+  --radius-md: 20px;
+  --backdrop-blur: none;
+  --font-main: 'Outfit', sans-serif;
+  background: #09090B;
+}
+body.theme-bento .card {
+  background: #18181B;
+  border: 1px solid #27272A;
+  border-radius: 20px;
+}
+
+/* -----------------------------------------------------------------------
+   THEME 9: AURORA UI (Flowing Mesh Glow)
+   ----------------------------------------------------------------------- */
+body.theme-aurora {
+  --bg-primary: #0F172A;
+  --bg-secondary: #1E1B4B;
+  --bg-card: rgba(15, 23, 42, 0.55);
+  --bg-card-hover: rgba(30, 41, 59, 0.7);
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+  --accent-cyan: #22D3EE;
+  --accent-purple: #A78BFA;
+  --border-color: rgba(255, 255, 255, 0.1);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.5);
+  --radius-md: 24px;
+  --backdrop-blur: blur(24px);
+  --font-main: 'Outfit', sans-serif;
+  background: #0F172A;
+}
+body.theme-aurora::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(49, 46, 129, 0.6) 0%, transparent 50%),
+    radial-gradient(circle at 90% 80%, rgba(34, 211, 238, 0.25) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(167, 139, 250, 0.25) 0%, transparent 55%);
+  pointer-events: none;
+  z-index: 0;
+  animation: auroraFlow 15s ease-in-out infinite alternate;
+}
+@keyframes auroraFlow {
+  0% { transform: scale(1) translate(0, 0); }
+  100% { transform: scale(1.15) translate(20px, -20px); }
+}
+body.theme-aurora .card {
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+}
+
+/* -----------------------------------------------------------------------
+   THEME 10: HOLOGRAPHIC UI (Iridescent Sheen)
+   ----------------------------------------------------------------------- */
+body.theme-holographic {
+  --bg-primary: #0A0A14;
+  --bg-secondary: #14141F;
+  --bg-card: #14141F;
+  --bg-card-hover: #1E1E2E;
+  --text-primary: #F0F0FA;
+  --text-secondary: #9494B8;
+  --text-muted: #6E6E85;
+  --accent-cyan: #6EFFB8;
+  --accent-purple: #FF6EC7;
+  --border-color: rgba(255, 255, 255, 0.2);
+  --shadow-lg: 0 10px 30px rgba(255, 110, 199, 0.2);
+  --radius-md: 20px;
+  --backdrop-blur: none;
+  --font-main: 'Space Grotesk', sans-serif;
+  background: #0A0A14;
+}
+body.theme-holographic .card {
+  background: linear-gradient(135deg, rgba(255, 110, 199, 0.15), rgba(110, 159, 255, 0.15), rgba(110, 255, 184, 0.15));
+  background-size: 300% 300%;
+  animation: holoSheen 8s ease infinite;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 20px;
+}
+@keyframes holoSheen {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* -----------------------------------------------------------------------
+   THEME 11: DARK NEON (High Voltage Glow)
+   ----------------------------------------------------------------------- */
+body.theme-dark-neon {
+  --bg-primary: #050508;
+  --bg-secondary: #0D0D12;
+  --bg-card: #0D0D12;
+  --bg-card-hover: #14141C;
+  --text-primary: #F0F0F5;
+  --text-secondary: #39FF14;
+  --text-muted: #7A7A88;
+  --accent-cyan: #39FF14;
+  --accent-purple: #FF3EC9;
+  --border-color: rgba(57, 255, 20, 0.5);
+  --border-glow: rgba(57, 255, 20, 0.8);
+  --shadow-lg: 0 0 12px rgba(57, 255, 20, 0.5), 0 0 24px rgba(57, 255, 20, 0.2);
+  --radius-md: 14px;
+  --backdrop-blur: none;
+  --font-main: 'Fira Code', monospace;
+  background: #050508;
+}
+body.theme-dark-neon .card {
+  background: #0D0D12;
+  border: 1px solid rgba(57, 255, 20, 0.5);
+  border-radius: 14px;
+}
+body.theme-dark-neon .card:hover {
+  box-shadow: 0 0 16px rgba(57, 255, 20, 0.6), 0 0 32px rgba(57, 255, 20, 0.25);
+}
+
+/* -----------------------------------------------------------------------
+   THEME 12: RETRO FUTURISM (80s Synthwave)
+   ----------------------------------------------------------------------- */
+body.theme-retrofuturism {
+  --bg-primary: #1A0B2E;
+  --bg-secondary: #2D1B4E;
+  --bg-card: #2A1B47;
+  --bg-card-hover: #36245B;
+  --text-primary: #FFF0F8;
+  --text-secondary: #FF6EC7;
+  --text-muted: #B79FCC;
+  --accent-cyan: #4FC3F7;
+  --accent-purple: #FF6EC7;
+  --accent-pink: #FFB74D;
+  --border-color: rgba(255, 110, 199, 0.4);
+  --shadow-lg: 0 0 20px rgba(255, 110, 199, 0.3);
+  --radius-md: 16px;
+  --backdrop-blur: none;
+  --font-main: 'Press Start 2P', monospace;
+  background: linear-gradient(180deg, #1A0B2E 0%, #2D1B4E 100%);
+}
+body.theme-retrofuturism .card {
+  background: #2A1B47;
+  border: 1px solid rgba(255, 110, 199, 0.4);
+  border-radius: 16px;
+}
+
+/* -----------------------------------------------------------------------
+   THEME 13: TERMINAL UI (CLI Phosphor)
+   ----------------------------------------------------------------------- */
+body.theme-terminal {
+  --bg-primary: #0C0C0C;
+  --bg-secondary: #111111;
+  --bg-card: #111111;
+  --bg-card-hover: #181818;
+  --text-primary: #00FF41;
+  --text-secondary: #00FF41;
+  --text-muted: #4D9960;
+  --accent-cyan: #00FF41;
+  --accent-purple: #00FF41;
+  --border-color: rgba(0, 255, 65, 0.4);
+  --border-glow: rgba(0, 255, 65, 0.7);
+  --shadow-lg: 0 0 12px rgba(0, 255, 65, 0.3);
+  --radius-md: 0px;
+  --backdrop-blur: none;
+  --font-main: 'Fira Code', monospace;
+  background: #0C0C0C;
+}
+body.theme-terminal .card {
+  background: #111111;
+  border: 1px solid rgba(0, 255, 65, 0.4);
+  border-radius: 0px;
+}
+
+/* -----------------------------------------------------------------------
+   THEME 14: APPLE STYLE (Human Interface Guidelines)
+   ----------------------------------------------------------------------- */
+body.theme-apple {
+  --bg-primary: #000000;
+  --bg-secondary: #1C1C1E;
+  --bg-card: #1C1C1E;
+  --bg-card-hover: #2C2C2E;
+  --text-primary: #FFFFFF;
+  --text-secondary: #8E8E93;
+  --text-muted: #636366;
+  --accent-cyan: #0A84FF;
+  --accent-purple: #5E5CE6;
+  --accent-pink: #FF375F;
+  --border-color: transparent;
+  --shadow-lg: 0 4px 20px rgba(0, 0, 0, 0.5);
+  --radius-md: 14px;
+  --backdrop-blur: none;
+  --font-main: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+  background: #000000;
+}
+body.theme-apple .card {
+  background: #1C1C1E;
+  border-radius: 14px;
+  border: none;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* -----------------------------------------------------------------------
+   THEME 15: WINDOWS FLUENT (Acrylic & Mica)
+   ----------------------------------------------------------------------- */
+body.theme-fluent {
+  --bg-primary: #1F1F1F;
+  --bg-secondary: #2C2C2C;
+  --bg-card: rgba(44, 44, 44, 0.7);
+  --bg-card-hover: rgba(55, 55, 55, 0.85);
+  --text-primary: #FFFFFF;
+  --text-secondary: #C5C5C5;
+  --text-muted: #888888;
+  --accent-cyan: #4CC2FF;
+  --accent-purple: #9D53F2;
+  --border-color: rgba(255, 255, 255, 0.08);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --radius-md: 8px;
+  --backdrop-blur: blur(30px);
+  --font-main: 'Segoe UI', sans-serif;
+  background: #1F1F1F;
+}
+body.theme-fluent .card {
+  background: rgba(44, 44, 44, 0.7);
+  backdrop-filter: blur(30px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+}
+
+/* -----------------------------------------------------------------------
+   THEME 16: PIXEL UI (8-Bit / 16-Bit Retro Arcade)
+   ----------------------------------------------------------------------- */
+body.theme-pixel {
+  --bg-primary: #0F0F1B;
+  --bg-secondary: #1F1F33;
+  --bg-card: #2B2B4A;
+  --bg-card-hover: #38385E;
+  --text-primary: #E0E0F0;
+  --text-secondary: #7C7CBA;
+  --text-muted: #555588;
+  --accent-cyan: #4DFFB8;
+  --accent-purple: #FF4D6D;
+  --border-color: #7C7CBA;
+  --shadow-lg: inset -4px -4px 0 #000000, inset 4px 4px 0 #7C7CBA;
+  --radius-md: 0px;
+  --backdrop-blur: none;
+  --font-main: 'Press Start 2P', monospace;
+  background: #0F0F1B;
+}
+body.theme-pixel .card {
+  background: #2B2B4A;
+  border: 4px solid #7C7CBA;
+  box-shadow: inset -4px -4px 0 #000000, inset 4px 4px 0 rgba(255, 255, 255, 0.2);
+  border-radius: 0px;
+}
+
+/* -----------------------------------------------------------------------
+   THEME 17: MINIMALISM (Swiss Design / Whitespace)
+   ----------------------------------------------------------------------- */
+body.theme-minimalism {
+  --bg-primary: #0A0A0A;
+  --bg-secondary: #141414;
+  --bg-card: #0A0A0A;
+  --bg-card-hover: #141414;
+  --text-primary: #F5F5F5;
+  --text-secondary: #737373;
+  --text-muted: #525252;
+  --accent-cyan: #6B87FF;
+  --accent-purple: #F5F5F5;
+  --border-color: #262626;
+  --shadow-lg: none;
+  --radius-md: 4px;
+  --backdrop-blur: none;
+  --font-main: 'Space Grotesk', sans-serif;
+  background: #0A0A0A;
+}
+body.theme-minimalism .card {
+  background: #0A0A0A;
+  border: 1px solid #262626;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+/* -----------------------------------------------------------------------
+   THEME 18: MAXIMALISM (Collaged Pop Art)
+   ----------------------------------------------------------------------- */
+body.theme-maximalism {
+  --bg-primary: #14101F;
+  --bg-secondary: #221A33;
+  --bg-card: #FF477E;
+  --bg-card-hover: #FF5C8D;
+  --text-primary: #FDF6EC;
+  --text-secondary: #FFD23F;
+  --text-muted: #2EC4B6;
+  --accent-cyan: #2EC4B6;
+  --accent-purple: #FFD23F;
+  --border-color: #FFD23F;
+  --shadow-lg: 6px 6px 0 #2EC4B6;
+  --radius-md: 0px;
+  --backdrop-blur: none;
+  --font-main: 'Press Start 2P', monospace;
+  background: #14101F;
+}
+body.theme-maximalism .card {
+  background: #FF477E;
+  border: 3px solid #FFD23F;
+  box-shadow: 6px 6px 0 #2EC4B6;
+  color: #FDF6EC;
+  border-radius: 0px;
+}
+
+/* ==========================================================================
+   EXPLICIT LIGHT MODE SPEC OVERRIDES FOR ALL 18 THEMES
+   ========================================================================== */
+
+/* 1. Glassmorphism Light */
+body.light-mode.theme-glassmorphism {
+  --bg-primary: #F5F3FF;
+  --bg-secondary: #FFE8D6;
+  --bg-card: rgba(255, 255, 255, 0.55);
+  --bg-card-hover: rgba(255, 255, 255, 0.75);
+  --text-primary: #1F2937;
+  --text-secondary: #4B5563;
+  --text-muted: #6B7280;
+  --accent-cyan: #7C6EF2;
+  --accent-purple: #7C6EF2;
+  --border-color: rgba(255, 255, 255, 0.7);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(135deg, #F5F3FF 0%, #FFE8D6 100%);
+}
+body.light-mode.theme-glassmorphism .card {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* 2. Neumorphism Light */
+body.light-mode.theme-neumorphism {
+  --bg-primary: #E0E5EC;
+  --bg-secondary: #D6DCE5;
+  --bg-card: #E0E5EC;
+  --bg-card-hover: #E4E9F0;
+  --text-primary: #3D4A5C;
+  --text-secondary: #7C8A9E;
+  --text-muted: #A3B1C6;
+  --accent-cyan: #4F7CFF;
+  --accent-purple: #4F7CFF;
+  --shadow-lg: 6px 6px 12px #A3B1C6, -6px -6px 12px #FFFFFF;
+  background: #E0E5EC;
+}
+body.light-mode.theme-neumorphism .card {
+  background: #E0E5EC;
+  box-shadow: 6px 6px 12px #A3B1C6, -6px -6px 12px #FFFFFF;
+  border: none;
+}
+
+/* 3. Claymorphism Light */
+body.light-mode.theme-claymorphism {
+  --bg-primary: #dde8f5;
+  --bg-secondary: #d0e0f0;
+  --bg-card: #ffffff;
+  --bg-card-hover: #ffffff;
+  --text-primary: #1a2540;
+  --text-secondary: #4a5880;
+  --text-muted: #7a8ab5;
+  --accent-cyan: #5b6ef5;
+  --accent-purple: #a855f7;
+  --accent-pink: #ec4899;
+  --shadow-lg: 20px 20px 40px #b0bdd8, -20px -20px 40px #ffffff, inset 4px 4px 8px rgba(255,255,255,0.7), inset -4px -4px 8px rgba(0,0,0,0.04);
+  background: #dde8f5;
+}
+body.light-mode.theme-claymorphism .card {
+  background: #ffffff;
+  color: #1a2540;
+  box-shadow: 20px 20px 40px #b0bdd8, -20px -20px 40px #ffffff, inset 4px 4px 8px rgba(255,255,255,0.7), inset -4px -4px 8px rgba(0,0,0,0.04);
+  border: none;
+  border-radius: 30px;
+}
+
+
+/* 4. Liquid Glass Light */
+body.light-mode.theme-liquid-glass {
+  --bg-primary: #F0F4F8;
+  --bg-secondary: #E2E8F0;
+  --bg-card: rgba(255, 255, 255, 0.4);
+  --bg-card-hover: rgba(255, 255, 255, 0.65);
+  --text-primary: #111111;
+  --text-secondary: #444444;
+  --text-muted: #666666;
+  --accent-cyan: #0A84FF;
+  --accent-purple: #0A84FF;
+  --border-color: rgba(255, 255, 255, 0.8);
+  background: #F0F4F8;
+}
+body.light-mode.theme-liquid-glass .card {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(30px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* 5. Cyberpunk Light ("Daylight Dystopia") */
+body.light-mode.theme-cyberpunk {
+  --bg-primary: #E8E6E0;
+  --bg-secondary: #DFDDD7;
+  --bg-card: #F5F3EE;
+  --bg-card-hover: #FFFFFF;
+  --text-primary: #14141F;
+  --text-secondary: #4A4A55;
+  --text-muted: #7A7A88;
+  --accent-cyan: #0099A8;
+  --accent-purple: #C41A6B;
+  --border-color: #C41A6B;
+  --shadow-lg: 4px 4px 0 #0099A8;
+  background: #E8E6E0;
+}
+body.light-mode.theme-cyberpunk .card {
+  background: #F5F3EE;
+  border: 1px solid #C41A6B;
+  box-shadow: 4px 4px 0 #0099A8;
+}
+
+/* 6. Material 3 Light */
+body.light-mode.theme-material3 {
+  --bg-primary: #FFFBFE;
+  --bg-secondary: #E7E0EC;
+  --bg-card: #FFFBFE;
+  --bg-card-hover: #F4EFF4;
+  --text-primary: #1C1B1F;
+  --text-secondary: #49454F;
+  --text-muted: #79747E;
+  --accent-cyan: #6750A4;
+  --accent-purple: #EADDFF;
+  --border-color: #79747E;
+  background: #FFFBFE;
+}
+body.light-mode.theme-material3 .card {
+  background: #E7E0EC;
+}
+
+/* 7. Neo-Brutalism Light */
+body.light-mode.theme-brutalism {
+  --bg-primary: #FFFDF5;
+  --bg-secondary: #F5F3EB;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #FFE500;
+  --text-primary: #000000;
+  --text-secondary: #1A1A1A;
+  --text-muted: #666666;
+  --accent-cyan: #FF3EA5;
+  --accent-purple: #3EFFA5;
+  --border-color: #000000;
+  --shadow-lg: 6px 6px 0 #000000;
+  background: #FFFDF5;
+}
+body.light-mode.theme-brutalism .card {
+  background: #FFFFFF;
+  color: #000000;
+  border: 3px solid #000000;
+  box-shadow: 6px 6px 0 #000000;
+}
+
+/* 8. Bento UI Light */
+body.light-mode.theme-bento {
+  --bg-primary: #F4F4F5;
+  --bg-secondary: #E4E4E7;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #FAFAFA;
+  --text-primary: #18181B;
+  --text-secondary: #71717A;
+  --text-muted: #A1A1AA;
+  --accent-cyan: #6366F1;
+  --accent-purple: #6366F1;
+  --border-color: #E4E4E7;
+  --shadow-lg: 0 1px 3px rgba(0, 0, 0, 0.06);
+  background: #F4F4F5;
+}
+body.light-mode.theme-bento .card {
+  background: #FFFFFF;
+  border: 1px solid #E4E4E7;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+/* 9. Aurora Light */
+body.light-mode.theme-aurora {
+  --bg-primary: #E0F7FA;
+  --bg-secondary: #F3E5F5;
+  --bg-card: rgba(255, 255, 255, 0.65);
+  --bg-card-hover: rgba(255, 255, 255, 0.85);
+  --text-primary: #1E293B;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --accent-cyan: #06B6D4;
+  --accent-purple: #7C3AED;
+  --border-color: rgba(255, 255, 255, 0.8);
+  background: linear-gradient(135deg, #E0F7FA 0%, #F3E5F5 50%, #FFF3E0 100%);
+}
+body.light-mode.theme-aurora .card {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* 10. Holographic Light */
+body.light-mode.theme-holographic {
+  --bg-primary: #F8F8FC;
+  --bg-secondary: #EDE9FE;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #F5F3FF;
+  --text-primary: #1A1A2E;
+  --text-secondary: #6E6E85;
+  --text-muted: #9494B8;
+  --accent-cyan: #6E9FFF;
+  --accent-purple: #FF6EC7;
+  --border-color: rgba(200, 182, 255, 0.5);
+  background: #F8F8FC;
+}
+body.light-mode.theme-holographic .card {
+  background: linear-gradient(135deg, rgba(255, 214, 255, 0.3), rgba(231, 198, 255, 0.3), rgba(187, 208, 255, 0.3));
+  border: 1px solid rgba(200, 182, 255, 0.6);
+}
+
+/* 11. Dark Neon Light */
+body.light-mode.theme-dark-neon {
+  --bg-primary: #FAFAFA;
+  --bg-secondary: #F0F0F0;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #F5F5F5;
+  --text-primary: #0A0A0F;
+  --text-secondary: #5A5A66;
+  --text-muted: #8A8A99;
+  --accent-cyan: #1FAA00;
+  --accent-purple: #C91E96;
+  --border-color: #1FAA00;
+  --shadow-lg: 0 2px 8px rgba(31, 170, 0, 0.15);
+  background: #FAFAFA;
+}
+body.light-mode.theme-dark-neon .card {
+  background: #FFFFFF;
+  border: 1px solid #1FAA00;
+}
+
+/* 12. Retro Futurism Light ("Daytime Chrome") */
+body.light-mode.theme-retrofuturism {
+  --bg-primary: #FFE8D6;
+  --bg-secondary: #FFD3E0;
+  --bg-card: #FFF7F0;
+  --bg-card-hover: #FFFFFF;
+  --text-primary: #3A1B47;
+  --text-secondary: #8B6F9E;
+  --text-muted: #B79FCC;
+  --accent-cyan: #2C9FCB;
+  --accent-purple: #E8548A;
+  --border-color: #E8548A;
+  background: linear-gradient(180deg, #FFE8D6 0%, #FFD3E0 100%);
+}
+body.light-mode.theme-retrofuturism .card {
+  background: #FFF7F0;
+  border: 1px solid #E8548A;
+}
+
+/* 13. Terminal Light ("Paper Terminal Amber") */
+body.light-mode.theme-terminal {
+  --bg-primary: #F5F1E6;
+  --bg-secondary: #FAF7EE;
+  --bg-card: #FAF7EE;
+  --bg-card-hover: #FFFFFF;
+  --text-primary: #5C4A1E;
+  --text-secondary: #8A7752;
+  --text-muted: #A89570;
+  --accent-cyan: #B8860B;
+  --accent-purple: #B8860B;
+  --border-color: rgba(184, 134, 11, 0.4);
+  background: #F5F1E6;
+}
+body.light-mode.theme-terminal .card {
+  background: #FAF7EE;
+  border: 1px solid rgba(184, 134, 11, 0.4);
+}
+
+/* 14. Apple Style Light */
+body.light-mode.theme-apple {
+  --bg-primary: #F2F2F7;
+  --bg-secondary: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #FAFAFC;
+  --text-primary: #000000;
+  --text-secondary: #8E8E93;
+  --text-muted: #AEAEB2;
+  --accent-cyan: #007AFF;
+  --accent-purple: #5856D6;
+  --border-color: transparent;
+  --shadow-lg: 0 1px 2px rgba(0, 0, 0, 0.04);
+  background: #F2F2F7;
+}
+body.light-mode.theme-apple .card {
+  background: #FFFFFF;
+  border: none;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+/* 15. Windows Fluent Light */
+body.light-mode.theme-fluent {
+  --bg-primary: #F3F3F3;
+  --bg-secondary: #E8E8E8;
+  --bg-card: rgba(255, 255, 255, 0.7);
+  --bg-card-hover: rgba(255, 255, 255, 0.85);
+  --text-primary: #1B1B1B;
+  --text-secondary: #616161;
+  --text-muted: #888888;
+  --accent-cyan: #0078D4;
+  --accent-purple: #0078D4;
+  --border-color: rgba(0, 0, 0, 0.08);
+  background: #F3F3F3;
+}
+body.light-mode.theme-fluent .card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(30px);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* 16. Pixel UI Light */
+body.light-mode.theme-pixel {
+  --bg-primary: #E8E4F0;
+  --bg-secondary: #F7F5FA;
+  --bg-card: #F7F5FA;
+  --bg-card-hover: #FFFFFF;
+  --text-primary: #1A1A2E;
+  --text-secondary: #4A4A7A;
+  --text-muted: #7A7A9E;
+  --accent-cyan: #D6294A;
+  --accent-purple: #2AA876;
+  --border-color: #4A4A7A;
+  background: #E8E4F0;
+}
+body.light-mode.theme-pixel .card {
+  background: #F7F5FA;
+  border: 4px solid #4A4A7A;
+}
+
+/* 17. Minimalism Light */
+body.light-mode.theme-minimalism {
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #FAFAFA;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #FAFAFA;
+  --text-primary: #111111;
+  --text-secondary: #666666;
+  --text-muted: #999999;
+  --accent-cyan: #111111;
+  --accent-purple: #111111;
+  --border-color: #EAEAEA;
+  background: #FFFFFF;
+}
+body.light-mode.theme-minimalism .card {
+  background: #FFFFFF;
+  border: 1px solid #EAEAEA;
+}
+
+/* 18. Maximalism Light */
+body.light-mode.theme-maximalism {
+  --bg-primary: #FFF8E7;
+  --bg-secondary: #FFF0CF;
+  --bg-card: #FF6B6B;
+  --bg-card-hover: #FF8585;
+  --text-primary: #1A1A1A;
+  --text-secondary: #4ECDC4;
+  --text-muted: #A78BFA;
+  --accent-cyan: #4ECDC4;
+  --accent-purple: #FFE66D;
+  --border-color: #1A1A1A;
+  background: #FFF8E7;
+}
+body.light-mode.theme-maximalism .card {
+  background: #FF6B6B;
+  border: 3px solid #1A1A1A;
+  color: #1A1A1A;
+}

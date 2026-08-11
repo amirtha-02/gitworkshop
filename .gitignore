@@ -1,0 +1,22 @@
+# NeoVerse UI Lab — Project-specific .gitignore
+# Pure static HTML/CSS/JS site — no build system, no dependencies
+
+# ── Temp/scratch files from the workshop exercises ──
+temp/
+*.log
+*.tmp
+*.bak
+
+# ── OS generated files ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editor-specific ──
+.vscode/
+.idea/
+
+# ── Optional: keep docs/ out if it's auto-generated ──
+# docs/
+
+# That's it — index.html, css/, js/, assets/ are ALL tracked
